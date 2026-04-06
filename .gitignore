@@ -1,0 +1,11 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# WebDriver
+chromedriver.exe
+
+# Temporary files
+tempCodeRunnerFile.py
+.DS_Store
